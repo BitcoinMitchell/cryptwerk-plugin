@@ -6,6 +6,6 @@
   ],
   "rebaseWhen": "behind-base-branch",
   "constraints": {
-    "php": "8.6.0"
+    "php": "8.6.1"
   }
 }
